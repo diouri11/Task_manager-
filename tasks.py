@@ -7,5 +7,5 @@ def add_tasks(task):
         
 
     
-
+    print ("loogging tasks. ....")
 
