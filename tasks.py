@@ -1,9 +1,11 @@
 tasks = []
 
 def add_tasks(task):
-    tasks.append(task)
-    print ("tasks added :", task)
+    if not task :
+        print ("empty task mot allowed")
+        return 
+        
 
-
+    
 
 
